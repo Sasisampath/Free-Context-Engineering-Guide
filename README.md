@@ -29,7 +29,7 @@ Vercel: import the approved repository at its root using Other (static-site) pre
 - public/assets/ — exact original SVG marks and Inter WOFF2 with SIL OFL licence, hosted locally.
 - tests/playground.test.mjs — eight Node tests covering all 64 switch combinations.
 - tests/browser_review.py — optional Python Playwright smoke test for actual static export, screenshots.
-- Production export screenshots (desktop, mobile, and playground) are available in the separate original review package.
+- screenshots/ — desktop and mobile hero captures of the production export, unchanged website source. Full-page and playground screenshots remain in the original saved review package.
 - VALIDATION.md and OFFICIAL_SOURCES.md — validation status and technical evidence.
 
 ## Maintenance
